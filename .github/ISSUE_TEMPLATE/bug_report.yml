@@ -1,0 +1,49 @@
+name: "Bug report · الإبلاغ عن خطأ"
+description: "Something in Snpcut does not work as expected · شيء في Snpcut لا يعمل كما ينبغي"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping us improve Snpcut. Please do not share private videos or personal data here.
+        شكرًا لمساعدتنا في تحسين Snpcut. لا تشارك هنا فيديوهات خاصة أو بيانات شخصية.
+  - type: input
+    id: app-version
+    attributes:
+      label: "App version · إصدار التطبيق"
+      description: "Android Settings › Apps › Snpcut · إعدادات أندرويد › التطبيقات › Snpcut"
+      placeholder: "1.4.0"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: "Phone model and Android version · طراز الهاتف وإصدار أندرويد"
+      placeholder: "Galaxy A54 · Android 14"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce · خطوات تكرار الخطأ"
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect? · ما الذي توقّعته؟"
+  - type: textarea
+    id: actual
+    attributes:
+      label: "What happened instead? · ما الذي حدث بدلًا من ذلك؟"
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: "Screenshots or a screen recording · لقطات شاشة أو تسجيل للشاشة"
+      description: "Drag files here · اسحب الملفات إلى هنا"

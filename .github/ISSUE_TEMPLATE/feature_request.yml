@@ -1,0 +1,20 @@
+name: "Feature idea · اقتراح ميزة"
+description: "Suggest an idea for Snpcut · اقترح فكرة لـ Snpcut"
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Your idea · فكرتك"
+      description: "What would you like Snpcut to do? · ماذا تريد أن يفعل Snpcut؟"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "How it would help · كيف ستفيدك"
+      description: "What are you making when you need it? · ما الذي تصنعه حين تحتاجها؟"
+  - type: textarea
+    id: media
+    attributes:
+      label: "Examples or screenshots · أمثلة أو صور"

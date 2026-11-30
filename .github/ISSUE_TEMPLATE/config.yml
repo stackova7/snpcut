@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Telegram community · مجتمع تيليجرام"
+    url: https://t.me/SnpCut
+    about: "Questions and news · الأسئلة والأخبار"
+  - name: "Privacy policy · سياسة الخصوصية"
+    url: https://snpcut.com/privacy/
+    about: "How Snpcut handles data · كيف يتعامل Snpcut مع البيانات"

@@ -1,83 +1,68 @@
+<a id="overview"></a>
+
 <div align="center">
 
-<img src="assets/logo.png" alt="Snpcut" width="128" />
+<img src="assets/logo.png" width="112" height="112" alt="SnpCut" />
 
-# Snpcut
+# SnpCut
 
-### Pro video editor for Android, in Arabic and English
+**Video editing for Android and Windows · محرّر فيديو لأندرويد وويندوز**
 
-Cut, color, animate and caption your videos, add music and voice, then export up to 4K, right on your phone.<br>
-Free, with no account and no ads.
+[**Download for Windows x64**](https://github.com/stackova7/snpcut/releases/download/windows-v0.1.0/SnpCut-Desktop-0.1.0-Windows-x64.zip) &nbsp; · &nbsp; [**Get it on Google Play**](https://play.google.com/store/apps/details?id=snapcut.app)
 
-<a href="https://play.google.com/store/apps/details?id=snapcut.app"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="84"></a>
+Windows 0.1.0 · Portable preview &nbsp; | &nbsp; Android 10+ · Google Play
 
-[![Android 10+](https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white)](https://play.google.com/store/apps/details?id=snapcut.app)
-![Arabic and English](https://img.shields.io/badge/UI-Arabic%20%7C%20English-0A84FF)
-![Free, no ads](https://img.shields.io/badge/Free-no%20ads%20%C2%B7%20no%20account-1F1F1F)
-[![Telegram](https://img.shields.io/badge/Telegram-SnpCut-26A5E4?logo=telegram&logoColor=white)](https://t.me/SnpCut)
-
-**[Website](https://snpcut.com)** · **[Google Play](https://play.google.com/store/apps/details?id=snapcut.app)** · **[Telegram](https://t.me/SnpCut)** · **[Privacy](https://snpcut.com/privacy/)** · **[العربية](#العربية)**
+[Windows setup](#windows) · [Android](#android) · [Support](#support) · [Website](https://snpcut.com) · [العربية](#العربية)
 
 </div>
 
-> [!NOTE]
-> This repository is Snpcut's public home on GitHub: news, and the place to report bugs and suggest ideas. The app's source code is proprietary and is not published here.
+<img src="assets/snpcut-desktop.png" alt="SnpCut Desktop in Arabic with a portrait preview, media library, keyframes and a five-track timeline" width="100%" />
 
-## Features
+<div align="center"><sub>SnpCut Desktop 0.1.0 &nbsp;·&nbsp; Across Worlds &nbsp;·&nbsp; مشروع «رحلة بين العوالم»</sub></div>
 
-**Edit on the timeline**
-- Trim by dragging clip edges; split, reorder, duplicate, replace and delete, with undo and redo
-- 15 transitions with a duration slider and *Apply to all*
-- Keyframes for position, size and rotation, with easing graphs
-- In, Out and Combo animations
-- Speed control that can keep the voice pitch, and speed curves: presets or your own
-- Freeze frame, reverse, crop, rotate, mirror and opacity
+<a id="windows"></a>
 
-**Look and color**
-- 19 adjustments, including brightness, contrast, curves, HSL, temperature, vignette and grain
-- Filters with a strength slider
-- Built-in effects, skin retouch, motion blur and masks
-- Picture-in-picture overlays with blend modes
-- Aspect ratios for every platform: 9:16, 16:9, 1:1, 4:3 and more
+## Windows
 
-**Text, captions and stickers**
-- About 30 built-in Arabic and Latin font families, plus downloadable font packs
-- Text styles: color, stroke, glow, background and shadow
-- Ready-made text templates with In, Out and Loop animations
-- Auto captions from your video's speech
-- Stickers, plus free content packs you can download inside the app
+**[Download SnpCut Desktop 0.1.0 for Windows x64 (ZIP)](https://github.com/stackova7/snpcut/releases/download/windows-v0.1.0/SnpCut-Desktop-0.1.0-Windows-x64.zip)** · [Release notes](https://github.com/stackova7/snpcut/releases/tag/windows-v0.1.0)
 
-**Audio**
-- Music from your phone, or the sound of any video
-- A sound-effects library with search and favorites
-- Voice-over recording with pause and resume
-- Volume, fades, loudness matching and beat marks
-- Noise reduction, voice isolation and speech enhancement, processed on your phone
-- Audio-wave visuals that pulse with your project's sound
-- Voice changer with voice filters and characters
+> [!IMPORTANT]
+> This portable build is an unsigned early preview. Windows may display a publisher warning. Keep a backup of your projects and original media. The desktop preview supports a subset of the Android editor’s tools.
 
-**Camera and projects**
-- Multi-clip camera with a timer, speed control and a built-in teleprompter
-- Projects saved on your phone, with covers and a 7-day trash
+1. Extract the entire ZIP into a folder. Keep the files together and open **SnpCut Desktop.exe** from that folder.
+2. SnpCut uses compatible **FFmpeg** and **ffprobe** tools on your Windows `PATH`. If needed, select a trusted tools folder or approve a one-time download of FFmpeg 8.1.1 Essentials from Gyan on GitHub (104 MiB). SnpCut verifies the download before use.
+3. Try the sample project or press **Ctrl + N** for a new project. Drag your media into the window or press **Ctrl + I** to import.
 
-**Export**
-- MP4 (H.264) at 480p, 720p, 1080p, 2K or 4K, as far as your phone supports
-- 24 to 60 fps and 5 to 100 Mbps, with an estimated file size
-- GIF export
+| On the timeline | In the preview |
+| --- | --- |
+| Arrange video, overlays and titles across three visual tracks. Mix two additional audio tracks. | Drag a layer to reposition it. Animate position, size and rotation with keyframes. |
+| Trim clip edges, split with **S**, adjust speed and add fades. | Adjust brightness, contrast, saturation and opacity. |
+| Import UTF-8 SRT subtitles as editable titles. | Style Arabic and English text, then export an MP4 with the titles in the picture. |
 
-## Requirements
+**Saving your work** — Press **Ctrl + S** to save a `.snpcut` file. It references the original media. To move a project to another Windows PC, use the File menu to save a copy with media, then move the whole folder. Press **F1** for shortcuts.
 
-- Android 10 or later, on a 64-bit (arm64) phone
-- 4K export depends on your phone's video encoder
+## Android
 
-## Feedback and support
+**[Get SnpCut on Google Play](https://play.google.com/store/apps/details?id=snapcut.app)** · Android 10 or later on a 64-bit ARM phone (arm64)
 
-- Found a bug or have an idea? **[Open an issue](../../issues/new/choose)** and include your phone model, Android version and app version.
-- Join the community on **[Telegram](https://t.me/SnpCut)**.
+Edit on your phone in Arabic or English. The Android app is free, with no ads or account required.
 
-## Privacy
+- **Editing and motion** — Trim, split, reorder and duplicate clips. Add transitions, keyframes, easing curves, speed ramps, freeze frames and reverse playback.
+- **Color and layers** — Adjust curves, HSL, temperature and grain. Combine filters, masks, motion blur and picture-in-picture layers with blend modes.
+- **Text and captions** — Choose Arabic and Latin fonts, animate titles, add stickers and generate captions from speech.
+- **Audio** — Record a voice-over, extract audio from video, browse sound effects and add beat markers. Use on-device noise reduction, voice isolation and audio-reactive visuals.
+- **Camera and projects** — Record multiple clips with a timer and teleprompter. Projects stay on your phone, with a seven-day trash folder.
+- **Export** — Save an MP4 (H.264) or GIF. Video options include 480p through 4K and 24–60 fps, subject to your phone’s encoder.
 
-Snpcut is free, with no account, no ads, no subscriptions and no in-app purchases. Your projects are saved on your phone. Read the full **[privacy policy](https://snpcut.com/privacy/)**.
+<a id="support"></a>
+
+## Support and feedback
+
+[Report a bug or suggest a feature](https://github.com/stackova7/snpcut/issues/new/choose) · [Telegram community](https://t.me/SnpCut) · [Privacy policy](https://snpcut.com/privacy/)
+
+Include your platform, app version and steps to reproduce the problem. Issues are public. Remove personal details, file paths and private footage from screenshots and recordings before posting.
+
+This repository hosts public downloads, news and feedback. SnpCut’s source code is proprietary.
 
 ---
 
@@ -85,70 +70,43 @@ Snpcut is free, with no account, no ads, no subscriptions and no in-app purchase
 
 ## العربية
 
-**Snpcut** محرّر فيديو احترافي لأندرويد، صُمّم لمن يصنعون محتواهم على الهاتف. قصّ مقاطعك، واضبط ألوانها، وحرّكها، وأضف إليها النصوص والشروحات والموسيقى والتعليق الصوتي، ثم صدّرها حتى دقة 4K. مجاني، بلا حساب ولا إعلانات.
+**SnpCut** محرّر فيديو بواجهة عربية وإنجليزية. اختر إصدار أندرويد للمونتاج على الهاتف، أو جرّب إصدار ويندوز للعمل على شاشة أكبر باستخدام الفأرة ولوحة المفاتيح.
 
-> هذا المستودع هو بيت Snpcut الرسمي على GitHub: الأخبار، ومكان الإبلاغ عن الأخطاء واقتراح الأفكار. الشيفرة المصدرية للتطبيق مملوكة لمطوّره وغير منشورة هنا.
+**[تنزيل نسخة ويندوز x64 المحمولة](https://github.com/stackova7/snpcut/releases/download/windows-v0.1.0/SnpCut-Desktop-0.1.0-Windows-x64.zip)** · **[تنزيل نسخة أندرويد من Google Play](https://play.google.com/store/apps/details?id=snapcut.app)** · [الموقع](https://snpcut.com)
 
-**[حمّله من Google Play](https://play.google.com/store/apps/details?id=snapcut.app)** · **[الموقع](https://snpcut.com)** · **[تيليجرام](https://t.me/SnpCut)** · **[سياسة الخصوصية](https://snpcut.com/privacy/)**
+### ويندوز
 
-### المزايا
+الإصدار **0.1.0** نسخة تجريبية مبكرة تضمّ مجموعة من أدوات محرّر أندرويد. الحزمة غير موقّعة رقميًا، وقد يعرض ويندوز تنبيهًا عن الناشر. احتفظ بنسخة احتياطية من مشاريعك والوسائط الأصلية.
 
-**التحرير على المخطط الزمني**
-- قصّ المقاطع بسحب حوافها، وقسّمها وأعد ترتيبها وكرّرها واستبدلها واحذفها، مع التراجع والإعادة
-- 15 انتقالًا بين المقاطع مع ضبط المدة و«تطبيق على الكل»
-- إطارات رئيسية للموضع والحجم والدوران، مع منحنيات للتسارع
-- حركات دخول وخروج ومركّبة
-- تحكّم بالسرعة مع خيار الحفاظ على طبقة الصوت، ومنحنيات سرعة جاهزة أو من رسمك
-- تجميد اللقطة، والتشغيل العكسي، والاقتصاص، والتدوير، والانعكاس، والشفافية
+1. فكّ ضغط ملف ZIP كاملًا، ثم شغّل **SnpCut Desktop.exe** من المجلد المستخرج. أبقِ ملفات البرنامج معًا.
+2. يستخدم البرنامج **FFmpeg** و**ffprobe** إذا توفّر إصدار متوافق منهما في مسار النظام. عند الحاجة، اختر مجلد الأداتين أو وافق على تنزيل حزمة FFmpeg 8.1.1 Essentials من Gyan عبر GitHub مرة واحدة بحجم 104 ميبيبايت تقريبًا. يتحقق البرنامج من بصمة الحزمة قبل تشغيلها.
+3. افتح المشروع التجريبي «رحلة بين العوالم»، أو ابدأ مشروعًا جديدًا بالضغط على **Ctrl + N**. اسحب ملفاتك إلى النافذة أو استوردها بالضغط على **Ctrl + I**.
 
-**المظهر والألوان**
-- 19 أداة ضبط، منها السطوع والتباين والمنحنيات وHSL ودرجة الحرارة وتظليل الأطراف والحبيبات
-- فلاتر مع شريط للتحكم بقوتها
-- مؤثرات مدمجة، وتنقيح البشرة، وتمويه الحركة، والأقنعة
-- صورة داخل صورة مع أوضاع الدمج
-- نسب عرض لكل منصة: ‎9:16 و‎16:9 و‎1:1 و‎4:3 وغيرها
+رتّب الفيديو والطبقات والعناوين على ثلاثة مسارات مرئية، وامزج الصوت على مسارين إضافيين. اسحب طرف المقطع للقصّ أو اضغط **S** لتقسيمه. عدّل السرعة والتلاشي والألوان والشفافية، وحرّك العناصر بنقاط تحكّم للموضع والحجم والدوران. يمكنك استيراد ترجمة SRT بترميز UTF-8، وتعديلها كعناوين تظهر في فيديو MP4 عند التصدير.
 
-**النصوص والشروحات والملصقات**
-- نحو 30 عائلة خطوط عربية ولاتينية مدمجة، وحزم خطوط قابلة للتنزيل
-- أنماط النص: اللون والحدود والتوهج والخلفية والظل
-- قوالب نصوص جاهزة مع حركات دخول وخروج وتكرار
-- شروحات تلقائية من كلام الفيديو
-- ملصقات، وحزم محتوى مجانية تنزّلها من داخل التطبيق
+اضغط **Ctrl + S** لحفظ المشروع. يحتفظ ملف `.snpcut` بمراجع للوسائط الأصلية. لنقل المشروع إلى كمبيوتر ويندوز آخر، اختر **حفظ نسخة مع الوسائط** من قائمة **ملف** وانقل المجلد كاملًا. اضغط **F1** لعرض الاختصارات.
 
-**الصوت**
-- موسيقى من هاتفك، أو صوت أي فيديو
-- مكتبة مؤثرات صوتية مع البحث والمفضلة
-- تسجيل التعليق الصوتي مع الإيقاف المؤقت والاستئناف
-- مستوى الصوت، والظهور والاختفاء التدريجي، وموازنة الجهارة، وعلامات الإيقاع
-- تقليل الضوضاء، وعزل الصوت البشري، وتحسين وضوح الكلام، وكلها على هاتفك
-- موجات صوتية تنبض مع صوت مشروعك
-- مغيّر الأصوات بفلاتر وشخصيات صوتية
+### أندرويد
 
-**الكاميرا والمشاريع**
-- كاميرا متعددة المقاطع مع المؤقت والتحكم بالسرعة وأداة تلقين مدمجة
-- مشاريع محفوظة على هاتفك بأغلفتها، وسلة مهملات تحتفظ بها 7 أيام
+يعمل التطبيق على هواتف أندرويد 10 أو أحدث بمعالج 64 بت من نوع arm64. وهو مجاني، بلا إعلانات، ولا يحتاج إلى حساب.
 
-**التصدير**
-- فيديو MP4 بترميز H.264 بدقة 480p أو 720p أو 1080p أو 2K أو 4K بحسب ما يدعمه هاتفك
-- من 24 إلى 60 إطارًا في الثانية، ومن 5 إلى 100 ميغابت في الثانية، مع تقدير لحجم الملف
-- تصدير GIF
-
-### المتطلبات
-
-- أندرويد 10 أو أحدث، على هاتف 64 بت (arm64)
-- التصدير بدقة 4K يعتمد على قدرة هاتفك
+- **التحرير والحركة** — قصّ المقاطع وقسّمها ورتّبها وكرّرها. أضف انتقالات ونقاط حركة ومنحنيات تسارع وسرعة، أو جمّد لقطة واعكس التشغيل.
+- **الألوان والطبقات** — اضبط المنحنيات ودرجات الألوان والحرارة والحبيبات، واجمع بين الفلاتر والأقنعة وتمويه الحركة وطبقات الصورة داخل الصورة بأوضاع مزج مختلفة.
+- **النصوص والترجمة** — اختر خطوطًا عربية ولاتينية، وحرّك العناوين، وأضف الملصقات، وأنشئ ترجمة تلقائية من الكلام.
+- **الصوت** — سجّل تعليقك، واستخرج الصوت من الفيديو، وأضف المؤثرات وعلامات الإيقاع. قلّل الضوضاء واعزل الصوت البشري على الهاتف، وأضف موجات تتفاعل مع الصوت.
+- **الكاميرا والمشاريع** — صوّر مقاطع متعدّدة بمؤقّت وأداة تلقين. تُحفظ المشاريع على الهاتف، وتبقى المحذوفات في السلة سبعة أيام.
+- **التصدير** — احفظ الفيديو بصيغة MP4 بترميز H.264 أو صدّر صورة GIF متحركة. تتراوح دقة الفيديو بين 480p و4K، ومعدل الإطارات بين 24 و60 إطارًا في الثانية، بحسب إمكانات الهاتف.
 
 ### الدعم والاقتراحات
 
-- وجدت خطأ أو عندك فكرة؟ **[افتح بلاغًا (Issue)](../../issues/new/choose)** واذكر طراز هاتفك وإصدار أندرويد وإصدار التطبيق.
-- انضم إلى مجتمعنا على **[تيليجرام](https://t.me/SnpCut)**.
+**[أبلغ عن خطأ أو اقترح ميزة](https://github.com/stackova7/snpcut/issues/new/choose)** · [مجتمع تيليجرام](https://t.me/SnpCut) · [سياسة الخصوصية](https://snpcut.com/privacy/)
 
-### الخصوصية
+اذكر نظام التشغيل وإصدار التطبيق وخطوات تكرار المشكلة. البلاغات علنية، لذا احذف البيانات الشخصية ومسارات الملفات وأيّ لقطات خاصة قبل إرفاق الصور أو التسجيلات.
 
-Snpcut مجاني، بلا حساب ولا إعلانات ولا اشتراكات ولا مشتريات داخل التطبيق، ومشاريعك محفوظة على هاتفك. اقرأ **[سياسة الخصوصية كاملة](https://snpcut.com/privacy/)**.
+هذه الصفحة مخصّصة للتنزيلات والأخبار والاقتراحات. الشيفرة المصدرية للتطبيق مملوكة لمطوّره وغير منشورة هنا.
 
 </div>
 
 ---
 
-<sub>© 2026 StacKova · Snpcut. All rights reserved. Google Play and the Google Play logo are trademarks of Google LLC.</sub>
+<sub>© 2026 StacKova · SnpCut. All rights reserved. Google Play is a trademark of Google LLC.</sub>

@@ -1,12 +1,20 @@
 name: "Feature idea · اقتراح ميزة"
-description: "Suggest an idea for Snpcut · اقترح فكرة لـ Snpcut"
+description: "Suggest an idea for SnpCut · اقترح فكرة لتطوير SnpCut"
 labels: ["enhancement"]
 body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Platform · نظام التشغيل"
+      options:
+        - "Android · أندرويد"
+        - "Windows · ويندوز"
+        - "Both · كلاهما"
   - type: textarea
     id: idea
     attributes:
       label: "Your idea · فكرتك"
-      description: "What would you like Snpcut to do? · ماذا تريد أن يفعل Snpcut؟"
+      description: "What would you like SnpCut to do? · ماذا تريد أن يفعل SnpCut؟"
     validations:
       required: true
   - type: textarea
@@ -18,3 +26,4 @@ body:
     id: media
     attributes:
       label: "Examples or screenshots · أمثلة أو صور"
+      description: "This issue is public. Remove private details first. · الاقتراح علني. احذف المعلومات الخاصة قبل الإرفاق."

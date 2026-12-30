@@ -1,25 +1,35 @@
 name: "Bug report · الإبلاغ عن خطأ"
-description: "Something in Snpcut does not work as expected · شيء في Snpcut لا يعمل كما ينبغي"
+description: "Report a problem in SnpCut on Android or Windows · أبلغ عن مشكلة في SnpCut على أندرويد أو ويندوز"
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping us improve Snpcut. Please do not share private videos or personal data here.
-        شكرًا لمساعدتنا في تحسين Snpcut. لا تشارك هنا فيديوهات خاصة أو بيانات شخصية.
+        This report will be public. Remove private footage, personal details and file paths before attaching screenshots or logs.
+
+        هذا البلاغ علني. احذف اللقطات الخاصة والبيانات الشخصية ومسارات الملفات قبل إرفاق الصور أو السجلات.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Platform · نظام التشغيل"
+      options:
+        - "Android · أندرويد"
+        - "Windows · ويندوز"
+    validations:
+      required: true
   - type: input
     id: app-version
     attributes:
       label: "App version · إصدار التطبيق"
-      description: "Android Settings › Apps › Snpcut · إعدادات أندرويد › التطبيقات › Snpcut"
-      placeholder: "1.4.0"
+      description: "Check Android app settings or the Windows ZIP filename. · راجع إعدادات التطبيق في أندرويد أو اسم ملف ZIP في ويندوز."
+      placeholder: "0.1.0"
     validations:
       required: true
   - type: input
     id: device
     attributes:
-      label: "Phone model and Android version · طراز الهاتف وإصدار أندرويد"
-      placeholder: "Galaxy A54 · Android 14"
+      label: "Device and OS version · الجهاز وإصدار النظام"
+      placeholder: "Galaxy A54 · Android 14 / Windows 11 · x64"
     validations:
       required: true
   - type: textarea

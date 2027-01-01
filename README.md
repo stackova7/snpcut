@@ -8,36 +8,45 @@
 
 **Video editing for Android and Windows · محرّر فيديو لأندرويد وويندوز**
 
-[**Download for Windows x64**](https://github.com/stackova7/snpcut/releases/download/windows-v0.1.0/SnpCut-Desktop-0.1.0-Windows-x64.zip) &nbsp; · &nbsp; [**Get it on Google Play**](https://play.google.com/store/apps/details?id=snapcut.app)
+[**Windows x64 · Installer EXE**](https://github.com/stackova7/snpcut/releases/download/windows-v0.20.0/SnpCut-Desktop-0.20.0-Windows-x64-Setup.exe) &nbsp; · &nbsp; [Portable ZIP](https://github.com/stackova7/snpcut/releases/download/windows-v0.20.0/SnpCut-Desktop-0.20.0-Windows-x64.zip) &nbsp; · &nbsp; [**Android · Google Play**](https://play.google.com/store/apps/details?id=snapcut.app)
 
-Windows 0.1.0 · Portable preview &nbsp; | &nbsp; Android 10+ · Google Play
+Windows 0.20.0 · Preview &nbsp; | &nbsp; Android 10+ · Google Play
 
 [Windows setup](#windows) · [Android](#android) · [Support](#support) · [Website](https://snpcut.com) · [العربية](#العربية)
 
 </div>
 
-<img src="assets/snpcut-desktop.png" alt="SnpCut Desktop in Arabic with a portrait preview, media library, keyframes and a five-track timeline" width="100%" />
+<img src="assets/snpcut-desktop.png" alt="SnpCut Desktop showing an Arabic title following an orange puck, with editable position keyframes on the timeline" width="100%" />
 
-<div align="center"><sub>SnpCut Desktop 0.1.0 &nbsp;·&nbsp; Across Worlds &nbsp;·&nbsp; مشروع «رحلة بين العوالم»</sub></div>
+<div align="center"><sub>SnpCut Desktop 0.20.0 &nbsp;·&nbsp; Motion tracking &nbsp;·&nbsp; تتبّع الحركة في مشروع «مدار»</sub></div>
 
 <a id="windows"></a>
 
 ## Windows
 
-**[Download SnpCut Desktop 0.1.0 for Windows x64 (ZIP)](https://github.com/stackova7/snpcut/releases/download/windows-v0.1.0/SnpCut-Desktop-0.1.0-Windows-x64.zip)** · [Release notes](https://github.com/stackova7/snpcut/releases/tag/windows-v0.1.0)
+**[Install SnpCut Desktop 0.20.0 for Windows x64](https://github.com/stackova7/snpcut/releases/download/windows-v0.20.0/SnpCut-Desktop-0.20.0-Windows-x64-Setup.exe)** · [Portable ZIP](https://github.com/stackova7/snpcut/releases/download/windows-v0.20.0/SnpCut-Desktop-0.20.0-Windows-x64.zip) · [Release notes and checksums](https://github.com/stackova7/snpcut/releases/tag/windows-v0.20.0)
 
 > [!IMPORTANT]
-> This portable build is an unsigned early preview. Windows may display a publisher warning. Keep a backup of your projects and original media. The desktop preview supports a subset of the Android editor’s tools.
+> This preview for Windows 10 and 11 x64 is unsigned. Windows may display a publisher warning. Keep backups of your original projects and media.
 
-1. Extract the entire ZIP into a folder. Keep the files together and open **SnpCut Desktop.exe** from that folder.
-2. SnpCut uses compatible **FFmpeg** and **ffprobe** tools on your Windows `PATH`. If needed, select a trusted tools folder or approve a one-time download of FFmpeg 8.1.1 Essentials from Gyan on GitHub (104 MiB). SnpCut verifies the download before use.
+1. Run the **EXE** to install for your account and open SnpCut Desktop from Start. If you prefer the **ZIP**, extract the whole folder and open **SnpCut Desktop.exe**.
+2. SnpCut looks for **FFmpeg** and **ffprobe**. If needed, select a trusted tools folder or approve the one-time download from Gyan on GitHub. SnpCut verifies the download before use.
 3. Try the sample project or press **Ctrl + N** for a new project. Drag your media into the window or press **Ctrl + I** to import.
 
-| On the timeline | In the preview |
+**Try motion tracking.** Select a video clip, open **Transform → Motion tracking**, and draw a box around a distinct detail. Choose **Track motion**, adjust the path and attach a title, image or video. Preview the result before applying editable keyframes.
+
+<details>
+<summary>View the tracking controls · عرض واجهة تتبّع الحركة</summary>
+
+<img src="assets/tracking.png" alt="Motion tracking path, controls for smoothing and layer placement, and a confidence graph" width="100%" />
+
+</details>
+
+| Editing | What you can do |
 | --- | --- |
-| Arrange video, overlays and titles across three visual tracks. Mix two additional audio tracks. | Drag a layer to reposition it. Animate position, size and rotation with keyframes. |
-| Trim clip edges, split with **S**, adjust speed and add fades. | Adjust brightness, contrast, saturation and opacity. |
-| Import UTF-8 SRT subtitles as editable titles. | Style Arabic and English text, then export an MP4 with the titles in the picture. |
+| Timeline and audio | Trim and split clips, adjust speed, add transitions and record voice-over. |
+| Titles and effects | Import SRT captions, animate masks, style Arabic and English titles and edit effect curves. |
+| Project exchange | Transfer an editable copy to compatible Android builds. Fonts and effects may differ. After Effects import supports a subset of features. |
 
 **Saving your work** — Press **Ctrl + S** to save a `.snpcut` file. It references the original media. To move a project to another Windows PC, use the File menu to save a copy with media, then move the whole folder. Press **F1** for shortcuts.
 
@@ -72,17 +81,19 @@ This repository hosts public downloads, news and feedback. SnpCut’s source cod
 
 **SnpCut** محرّر فيديو بواجهة عربية وإنجليزية. اختر إصدار أندرويد للمونتاج على الهاتف، أو جرّب إصدار ويندوز للعمل على شاشة أكبر باستخدام الفأرة ولوحة المفاتيح.
 
-**[تنزيل نسخة ويندوز x64 المحمولة](https://github.com/stackova7/snpcut/releases/download/windows-v0.1.0/SnpCut-Desktop-0.1.0-Windows-x64.zip)** · **[تنزيل نسخة أندرويد من Google Play](https://play.google.com/store/apps/details?id=snapcut.app)** · [الموقع](https://snpcut.com)
+**[تنزيل مثبّت ويندوز EXE](https://github.com/stackova7/snpcut/releases/download/windows-v0.20.0/SnpCut-Desktop-0.20.0-Windows-x64-Setup.exe)** · [نسخة محمولة ZIP](https://github.com/stackova7/snpcut/releases/download/windows-v0.20.0/SnpCut-Desktop-0.20.0-Windows-x64.zip) · **[أندرويد على Google Play](https://play.google.com/store/apps/details?id=snapcut.app)** · [الموقع](https://snpcut.com)
 
 ### ويندوز
 
-الإصدار **0.1.0** نسخة تجريبية مبكرة تضمّ مجموعة من أدوات محرّر أندرويد. الحزمة غير موقّعة رقميًا، وقد يعرض ويندوز تنبيهًا عن الناشر. احتفظ بنسخة احتياطية من مشاريعك والوسائط الأصلية.
+الإصدار **0.20.0** تجريبي لويندوز 10 و11 بنواة x64. الحزمة غير موقّعة رقميًا، وقد يعرض ويندوز تحذيرًا بشأن الناشر. احتفظ بنسخة احتياطية من مشاريعك والوسائط الأصلية. تتوفّر بصمات الملفات في [صفحة الإصدار](https://github.com/stackova7/snpcut/releases/tag/windows-v0.20.0).
 
-1. فكّ ضغط ملف ZIP كاملًا، ثم شغّل **SnpCut Desktop.exe** من المجلد المستخرج. أبقِ ملفات البرنامج معًا.
-2. يستخدم البرنامج **FFmpeg** و**ffprobe** إذا توفّر إصدار متوافق منهما في مسار النظام. عند الحاجة، اختر مجلد الأداتين أو وافق على تنزيل حزمة FFmpeg 8.1.1 Essentials من Gyan عبر GitHub مرة واحدة بحجم 104 ميبيبايت تقريبًا. يتحقق البرنامج من بصمة الحزمة قبل تشغيلها.
-3. افتح المشروع التجريبي «رحلة بين العوالم»، أو ابدأ مشروعًا جديدًا بالضغط على **Ctrl + N**. اسحب ملفاتك إلى النافذة أو استوردها بالضغط على **Ctrl + I**.
+1. شغّل ملف **EXE** للتثبيت لحسابك ثم افتح SnpCut Desktop من قائمة ابدأ. لاستخدام النسخة المحمولة، فكّ ضغط ملف **ZIP** كاملًا ثم شغّل **SnpCut Desktop.exe**.
+2. يحتاج المحرّر إلى **FFmpeg** و**ffprobe**. عند الحاجة، اختر مجلد الأداتين أو وافق على تنزيلهما من Gyan عبر GitHub مرة واحدة. يتحقق البرنامج من بصمة الحزمة قبل تشغيلها.
+3. جرّب المشروع المرفق أو اضغط **Ctrl + N** لبدء مشروع جديد. اسحب ملفاتك إلى النافذة أو استوردها بالضغط على **Ctrl + I**.
 
-رتّب الفيديو والطبقات والعناوين على ثلاثة مسارات مرئية، وامزج الصوت على مسارين إضافيين. اسحب طرف المقطع للقصّ أو اضغط **S** لتقسيمه. عدّل السرعة والتلاشي والألوان والشفافية، وحرّك العناصر بنقاط تحكّم للموضع والحجم والدوران. يمكنك استيراد ترجمة SRT بترميز UTF-8، وتعديلها كعناوين تظهر في فيديو MP4 عند التصدير.
+**لتجربة تتبّع الحركة** حدّد مقطع فيديو واختر **تحويل ← تتبّع الحركة**. اسحب مستطيلًا حول تفصيل واضح، ثم اضغط **بدء التتبّع**. اربط نصًا أو صورة أو فيديو بالمسار وعاين النتيجة قبل تطبيق الحركة.
+
+يمكنك رسم الأقنعة وتحريكها، وتعديل منحنيات المؤثرات، وتسجيل تعليق صوتي، واستيراد ترجمة SRT. يدعم المحرّر بعض ميزات ملفات After Effects. يمكنك نقل نسخة قابلة للتحرير إلى إصدار أندرويد المتوافق، وقد تختلف بعض الخطوط والمؤثرات.
 
 اضغط **Ctrl + S** لحفظ المشروع. يحتفظ ملف `.snpcut` بمراجع للوسائط الأصلية. لنقل المشروع إلى كمبيوتر ويندوز آخر، اختر **حفظ نسخة مع الوسائط** من قائمة **ملف** وانقل المجلد كاملًا. اضغط **F1** لعرض الاختصارات.
 
